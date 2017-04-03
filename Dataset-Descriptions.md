@@ -1,3 +1,5 @@
+Descriptions of each of the datasets that have been processed.
+
 ### 1. Sandy Zone A Contextual Users
  - All Users (~1.2k) http://epic-analytics.cs.colorado.edu:9000/chime/movement-derivation/sandy_zone_a_contextual/
  - GeoVulnerable (~118) [Google Drive](https://docs.google.com/spreadsheets/d/1MvuhE3fb4cyMOs_mAbR4oGNWTS-feSIZpK-8zzzsum4/edit#gid=0) with calculated home location IN ZONE A.
