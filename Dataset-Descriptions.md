@@ -7,7 +7,16 @@ Descriptions of each of the datasets that have been processed.
 **Process**:
 [GeoCollection of Users (~3M)](http://epic.cs.colorado.edu/Twitter-Movement-Derivation/dataset#9.62/40.7219/-73.9028) >> Has tweet in Zone A (~23K)>> Is cluster-able (~8K)>> Has calculable home location (~1.2K)>> Full Contextual Streams from August thru November
 
+Zone A Users (A user with a tweet in Zone A) -- subset of Geovulnerable are in this list): 
+
+     /data/chime/geo/zone_a_users_stage_2_temporal_clusters_with_home
+
 ### 2. Sandy New Jersey Contextual Users
+
+Geovulnerable New Jersey Users (as identified by arbitrary coastal outline (~331 users) are all available here: 
+
+    /data/chime/geo/sandy_new_jersey_geovulnerable_contextual_stage2/
+
 
 
 ### 3. Matthew (Various Counties)
