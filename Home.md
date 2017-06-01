@@ -1,4 +1,3 @@
-Welcome to the Twitter-Movement-Derivation wiki!
 
 ### Hurricane Sandy Data Collection
 3M tweets from [Map of data collection](http://epic.cs.colorado.edu/Twitter-Movement-Derivation/dataset#7.15/39.783/-73.623).
