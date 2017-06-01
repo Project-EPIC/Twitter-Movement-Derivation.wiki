@@ -1,5 +1,5 @@
 
-### Hurricane Sandy Data Collection
+## 1. Hurricane Sandy Data Collection
 3M tweets from [Map of data collection](http://epic.cs.colorado.edu/Twitter-Movement-Derivation/dataset#7.15/39.783/-73.623).
 
 Raw GNIP data located at `/data/chime/MovementDerivationGeoGNIP/VulnerableLocations`. These data are separated into 6 different requests. (`vulnerable_locations2 - 7`)
@@ -22,3 +22,4 @@ The contents of these folders are fulL GNIP format `geojsonl` files of the geo l
 
 *Note*: These are not mutually exclusive, especially in New York City. Users can exist in more than one of these folders.
 
+## 2. Hurricane Matthew Data Collection
