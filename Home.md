@@ -15,6 +15,6 @@ Raw GNIP data located at `/data/chime/MovementDerivationGeoGNIP/VulnerableLocati
 | NJ  - Atlantic City | |
 | NJ  - Brigantine | |
 | NJ  - Central Interior | |
-| NJ  - Northern Barrier | |
-| NJ  - Northern Interior | |
-| NJ  - Southern Barrier | | 
+| NJ  - [Northern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernBarrier.geojson#7.85/40.022/-73.754) | |
+| NJ  - [Northern Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernInterior.geojson#9.13/39.7457/-73.9839) | |
+| NJ  - [Southern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_SouthernBarrier.geojson#9.13/39.2025/-74.4508) | | 
