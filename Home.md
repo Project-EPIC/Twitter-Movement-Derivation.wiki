@@ -10,15 +10,15 @@ Raw GNIP data located at `/data/chime/MovementDerivationGeoGNIP/VulnerableLocati
 
 | Region         | Users with at least 3 tweets | Geo Collection Location |
 |----------------|------------------------------|-------------------------|
-| NYC - [Zone A](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneA.geojson&load=false#9.99/40.6820/-73.9107) | X | `/data/chime/geo2/NYC/ZoneA` |
-| NYC - [Zone B](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneB.geojson&load=false#9.99/40.6820/-73.9107) | X | `/data/chime/geo2/NYC/ZoneB` |
-| NYC - [Zone C](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneC.geojson&load=false#9.99/40.6820/-73.9107) | X | `/data/chime/geo2/NYC/ZoneC` |
-| NJ  - [Atlantic City](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_AtlanticCity.geojson#8.83/39.4199/-74.3570)      | X | `/data/chime/geo2/NJ/AtlanticCity` |
-| NJ  - [Brigantine](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_Brigantine.geojson#8.83/39.4199/-74.3570)        | X | `/data/chime/geo2/NJ/Brigantine` |
-| NJ  - [Central Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_CentralInterior.geojson#8.83/39.4199/-74.3570)   | X | `/data/chime/geo2/NJ/CentralInterior` |
-| NJ  - [Northern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernBarrier.geojson#7.85/40.022/-73.754)     | X | `/data/chime/geo2/NJ/NorthernBarrier` |
-| NJ  - [Northern Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernInterior.geojson#9.13/39.7457/-73.9839)  | X | `/data/chime/geo2/NJ/NorthernInterior` | 
-| NJ  - [Southern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_SouthernBarrier.geojson#9.13/39.2025/-74.4508)   | X | `/data/chime/geo2/NJ/SouthernBarrier` |
+| NYC - [Zone A](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneA.geojson&load=false#9.99/40.6820/-73.9107) | 6,872 | `/data/chime/geo2/NYC/ZoneA` |
+| NYC - [Zone B](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneB.geojson&load=false#9.99/40.6820/-73.9107) | 15,500 | `/data/chime/geo2/NYC/ZoneB` |
+| NYC - [Zone C](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneC.geojson&load=false#9.99/40.6820/-73.9107) | 18371 | `/data/chime/geo2/NYC/ZoneC` |
+| NJ  - [Atlantic City](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_AtlanticCity.geojson#8.83/39.4199/-74.3570)      | 1,697 | `/data/chime/geo2/NJ/AtlanticCity` |
+| NJ  - [Brigantine](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_Brigantine.geojson#8.83/39.4199/-74.3570)        | 109 | `/data/chime/geo2/NJ/Brigantine` |
+| NJ  - [Central Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_CentralInterior.geojson#8.83/39.4199/-74.3570)   | 936 | `/data/chime/geo2/NJ/CentralInterior` |
+| NJ  - [Northern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernBarrier.geojson#7.85/40.022/-73.754)     | 3,279 | `/data/chime/geo2/NJ/NorthernBarrier` |
+| NJ  - [Northern Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernInterior.geojson#9.13/39.7457/-73.9839)  | 1,372 | `/data/chime/geo2/NJ/NorthernInterior` | 
+| NJ  - [Southern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_SouthernBarrier.geojson#9.13/39.2025/-74.4508)   | 1000 | `/data/chime/geo2/NJ/SouthernBarrier` |
 
 The contents of these folders are fulL GNIP format `geojsonl` files of the geo located collection. These are synonymous with `stage0`, meaning that the next step is to feed these directories into `stage1` for geographic clustering
 
