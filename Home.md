@@ -18,7 +18,7 @@ Raw GNIP data located at `/data/chime/MovementDerivationGeoGNIP/VulnerableLocati
 | NJ  - [Central Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_CentralInterior.geojson#8.83/39.4199/-74.3570)   | 936 | `/data/chime/geo2/NJ/CentralInterior` |
 | NJ  - [Northern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernBarrier.geojson#7.85/40.022/-73.754)     | 3,279 | `/data/chime/geo2/NJ/NorthernBarrier` |
 | NJ  - [Northern Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernInterior.geojson#9.13/39.7457/-73.9839)  | 1,372 | `/data/chime/geo2/NJ/NorthernInterior` | 
-| NJ  - [Southern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_SouthernBarrier.geojson#9.13/39.2025/-74.4508)   | 1000 | `/data/chime/geo2/NJ/SouthernBarrier` |
+| NJ  - [Southern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_SouthernBarrier.geojson#9.13/39.2025/-74.4508)   | 1,000 | `/data/chime/geo2/NJ/SouthernBarrier` |
 
 The contents of these folders are fulL GNIP format `geojsonl` files of the geo located collection. These are synonymous with `stage0`, meaning that the next step is to feed these directories into `stage1` for geographic clustering
 
