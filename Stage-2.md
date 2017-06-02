@@ -1,0 +1,1 @@
+Stage 2 is the temporal processing stage to determine what clusters users are most active at any given time.
