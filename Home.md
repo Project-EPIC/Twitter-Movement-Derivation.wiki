@@ -2,6 +2,8 @@
 ## 1. Hurricane Sandy Data Collection
 3M tweets from [Map of data collection](http://epic.cs.colorado.edu/Twitter-Movement-Derivation/dataset#7.15/39.783/-73.623).
 
+This includes data from 144,728 users.
+
 Raw GNIP data located at `/data/chime/MovementDerivationGeoGNIP/VulnerableLocations`. These data are separated into 6 different requests. (`vulnerable_locations2 - 7`)
 
 
