@@ -8,9 +8,9 @@ Raw GNIP data located at `/data/chime/MovementDerivationGeoGNIP/VulnerableLocati
 
 
 
-| Region         | Users with at least 3 tweets | Geo Collection Location |
-|----------------|------------------------------|-------------------------|
-| NYC - [Zone A](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneA.geojson&load=false#9.99/40.6820/-73.9107) | 6,872 | `/data/chime/geo2/NYC/ZoneA` |
+| Region         | Users with at least 3 tweets | Geo Collection Location | |
+|----------------|------------------------------|-------------------------|--------------|
+| NYC - [Zone A](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneA.geojson&load=false#9.99/40.6820/-73.9107) | 6,872 | `/data/chime/geo2/NYC/ZoneA` | [Google Drive](https://docs.google.com/spreadsheets/d/1MvuhE3fb4cyMOs_mAbR4oGNWTS-feSIZpK-8zzzsum4/edit#gid=2035230902) |
 | NYC - [Zone B](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneB.geojson&load=false#9.99/40.6820/-73.9107) | 15,500 | `/data/chime/geo2/NYC/ZoneB` |
 | NYC - [Zone C](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NYC_ZoneC.geojson&load=false#9.99/40.6820/-73.9107) | 18371 | `/data/chime/geo2/NYC/ZoneC` |
 | NJ  - [Atlantic City](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_AtlanticCity.geojson#8.83/39.4199/-74.3570)      | 1,697 | `/data/chime/geo2/NJ/AtlanticCity` |
