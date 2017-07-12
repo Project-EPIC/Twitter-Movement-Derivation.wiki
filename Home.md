@@ -20,7 +20,7 @@ Raw GNIP data located at `/data/chime/MovementDerivationGeoGNIP/VulnerableLocati
 | NJ  - [Northern Interior](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_NorthernInterior.geojson#9.13/39.7457/-73.9839)  | 1,372 | `/data/chime/geo2/NJ/NorthernInterior` | 
 | NJ  - [Southern Barrier](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/NJ_SouthernBarrier.geojson#9.13/39.2025/-74.4508)   | 1,000 | `/data/chime/geo2/NJ/SouthernBarrier` |
 
-The contents of these folders are fulL GNIP format `geojsonl` files of the geo located collection. These are synonymous with `stage0`, meaning that the next step is to feed these directories into `stage1` for geographic clustering
+The contents of these folders are full GNIP format `geojsonl` files of the geo located collection. These are synonymous with `stage0`, meaning that the next step is to feed these directories into `stage1` for geographic clustering
 
 *Note*: These are not mutually exclusive, especially in New York City. Users can exist in more than one of these folders.
 
