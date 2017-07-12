@@ -25,3 +25,10 @@ The contents of these folders are full GNIP format `geojsonl` files of the geo l
 *Note*: These are not mutually exclusive, especially in New York City. Users can exist in more than one of these folders.
 
 ## 2. Hurricane Matthew Data Collection
+
+| FL  - [Brevard County (ZoneA)]()      | 2,875 | `/data/chime/geo2/FL/brevard_zone_a` |
+| FL  - [Duvall County])          | 6,629   | `/data/chime/geo2/FL/duvall_county` |
+| FL  - [Indian, Martin, Lucie Counties]()   | 1,348   | `/data/chime/geo2/FL/indian_martin_lucie_counties` |
+| FL  - [Martin, Palm Beach Counties]()      | 5,769 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
+| FL  - [Martin, Palm Beach Counties (Inland)]()      | 61 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
+| FL  - [Volusia County]()   | 2,910   | `/data/chime/geo2/FL/volusia_county` |
