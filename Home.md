@@ -28,7 +28,7 @@ The contents of these folders are full GNIP format `geojsonl` files of the geo l
 
 This includes data from > 33,000 Users, filtered down to the following:
 
-| Region         | Users with at least 3 tweets | Geo Collection Location (`/data/chime/geo2) | GeoVulnerable Users? |
+| Region         | Users with at least 3 tweets | Geo Collection Location (`/data/chime/geo2`) | GeoVulnerable Users? |
 |----------------|------------------------------|-------------------------|----------------------|
 | FL  - [Brevard County (ZoneA)](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_Brevard_ZoneA.geojson#8.93/28.3073/-80.6517)      | 737 | `FL/brevard_zone_a` | [users](https://docs.google.com/spreadsheets/d/1i07O08LnFdlIFLPRqhgGJMoVm4U7Dq1O0s2vQ8hnQY4/edit#gid=1252920606)
 | FL  - [Duvall County](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_DuvallCounty.geojson#8.62/30.2313/-81.6316)          | 2,467   | `FL/duvall_county` | [users](https://docs.google.com/spreadsheets/d/1i07O08LnFdlIFLPRqhgGJMoVm4U7Dq1O0s2vQ8hnQY4/edit#gid=1129962801)
