@@ -27,9 +27,9 @@ The contents of these folders are full GNIP format `geojsonl` files of the geo l
 ## 2. Hurricane Matthew Data Collection
 | Region         | Users with at least 3 tweets | Geo Collection Location | GeoVulnerable Users? |
 |----------------|------------------------------|-------------------------|----------------------|
-| FL  - [Brevard County (ZoneA)]()      | 737 | `/data/chime/geo2/FL/brevard_zone_a` |
-| FL  - [Duvall County])          | 2,467   | `/data/chime/geo2/FL/duvall_county` |
-| FL  - [Indian, Martin, Lucie Counties]()   | 440   | `/data/chime/geo2/FL/indian_martin_lucie_counties` |
-| FL  - [Martin, Palm Beach Counties]()      | 1,992 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
-| FL  - [Martin, Palm Beach Counties (Inland)]()      | 14 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
-| FL  - [Volusia County]()   | 799   | `/data/chime/geo2/FL/volusia_county` |
+| FL  - [Brevard County (ZoneA)](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_Brevard_ZoneA.geojson#8.93/28.3073/-80.6517)      | 737 | `/data/chime/geo2/FL/brevard_zone_a` |
+| FL  - [Duvall County](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_DuvallCounty.geojson#8.62/30.2313/-81.6316)          | 2,467   | `/data/chime/geo2/FL/duvall_county` |
+| FL  - [Indian, Martin, Lucie Counties](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_Indian_Martin_Lucie_Counties.geojson#6.55/27.756/-80.099)   | 440   | `/data/chime/geo2/FL/indian_martin_lucie_counties` |
+| FL  - [Martin, Palm Beach Counties](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_Martin_Palm_Beach_Counties.geojson#8.57/26.5367/-79.7688)      | 1,992 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
+| FL  - [Martin, Palm Beach Counties (Inland)](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_Martin_Palm_Beach_Counties_Inland.geojson#8.14/26.8438/-80.2398)      | 14 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
+| FL  - [Volusia County](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_Volusia_County.geojson#8.44/29.1911/-80.9542)   | 799   | `/data/chime/geo2/FL/volusia_county` |
