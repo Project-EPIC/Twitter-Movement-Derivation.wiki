@@ -25,6 +25,9 @@ The contents of these folders are full GNIP format `geojsonl` files of the geo l
 *Note*: These are not mutually exclusive, especially in New York City. Users can exist in more than one of these folders.
 
 ## 2. Hurricane Matthew Data Collection
+
+This includes data from > 33,000 Users, filtered down to the following:
+
 | Region         | Users with at least 3 tweets | Geo Collection Location | GeoVulnerable Users? |
 |----------------|------------------------------|-------------------------|----------------------|
 | FL  - [Brevard County (ZoneA)](http://www.townsendjennings.com/geo/?src=http://epic-analytics.cs.colorado.edu:9000/jennings/geovulnerable_geoms/FL_Brevard_ZoneA.geojson#8.93/28.3073/-80.6517)      | 737 | `/data/chime/geo2/FL/brevard_zone_a` |
