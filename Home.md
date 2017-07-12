@@ -27,9 +27,9 @@ The contents of these folders are full GNIP format `geojsonl` files of the geo l
 ## 2. Hurricane Matthew Data Collection
 | Region         | Users with at least 3 tweets | Geo Collection Location | GeoVulnerable Users? |
 |----------------|------------------------------|-------------------------|----------------------|
-| FL  - [Brevard County (ZoneA)]()      | 2,875 | `/data/chime/geo2/FL/brevard_zone_a` |
-| FL  - [Duvall County])          | 6,629   | `/data/chime/geo2/FL/duvall_county` |
-| FL  - [Indian, Martin, Lucie Counties]()   | 1,348   | `/data/chime/geo2/FL/indian_martin_lucie_counties` |
-| FL  - [Martin, Palm Beach Counties]()      | 5,769 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
-| FL  - [Martin, Palm Beach Counties (Inland)]()      | 61 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
-| FL  - [Volusia County]()   | 2,910   | `/data/chime/geo2/FL/volusia_county` |
+| FL  - [Brevard County (ZoneA)]()      | 737 | `/data/chime/geo2/FL/brevard_zone_a` |
+| FL  - [Duvall County])          | 2,467   | `/data/chime/geo2/FL/duvall_county` |
+| FL  - [Indian, Martin, Lucie Counties]()   | 440   | `/data/chime/geo2/FL/indian_martin_lucie_counties` |
+| FL  - [Martin, Palm Beach Counties]()      | 1,992 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
+| FL  - [Martin, Palm Beach Counties (Inland)]()      | 14 | `/data/chime/geo2/FL/martin_palm_beach_counties` |
+| FL  - [Volusia County]()   | 799   | `/data/chime/geo2/FL/volusia_county` |
