@@ -4,6 +4,11 @@ Movement Derivation
 ### Concept
 Can we identify evacuation / shelter-in-place behavior easier with geo-tagged Twitter activity.
 
+### Validity / Trustworthiness
+Of all the data we've looked at, I've identified a trend change in who is posting geo-located information (and how). Hurricane Sandy saw mostly younger people on Twitter posting from within Twitter with the geotag.
+
+Hurricanes Matthew and Harvey/Irma/Maria (HIM) see a different practice altogether: `geolocation`. I define this as the difference between having a "geotag" like a latitude and longitude and instead locating to the nearest _location_ that means something to people.  As such, we have a lot of tweets from "Miami Beach" in the Irma collection or "Pearland, TX" in the Harvey collection.
+
 ### Why it's hard and not working well anymore
 - People geo-tag differently, the platforms have changed dramatically.
 - Geotags are no longer trustworthy
