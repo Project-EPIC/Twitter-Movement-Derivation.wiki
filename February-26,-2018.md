@@ -12,7 +12,7 @@ Hurricanes Matthew and Harvey/Irma/Maria (HIM) see a different practice altogeth
 ### Why it's hard and not working well anymore
 - People geo-tag differently, the platforms have changed dramatically.
 
-[Hurricane Sandy Example](http://tweetsonamap.com/evacuation/?root=http://epic-analytics.cs.colorado.edu:9001/NEW/NYC_ZONEA/&user=KevyKevsaunders#14/40.6431/-74.0993)
+[Hurricane Sandy Example 1](http://tweetsonamap.com/evacuation/?root=http://epic-analytics.cs.colorado.edu:9001/NEW/NYC_ZONEA/&user=KevyKevsaunders#14/40.6431/-74.0993) [2](http://tweetsonamap.com/evacuation/?root=http://epic-analytics.cs.colorado.edu:9001/NEW/NYC_ZONEA/&user=LaLaHearts#14/40.5862/-73.9315)
 
 - Geotags are no longer trustworthy
 
