@@ -7,7 +7,7 @@ Can we identify evacuation / shelter-in-place behavior easier with geo-tagged Tw
 ### Validity / Trustworthiness
 Of all the data we've looked at, I've identified a trend change in who is posting geo-located information (and how). Hurricane Sandy saw mostly younger people on Twitter posting from within Twitter with the geotag.
 
-Hurricanes Matthew and Harvey/Irma/Maria (HIM) see a different practice altogether: `geolocation`. I define this as the difference between having a "geotag" like a latitude and longitude and instead locating to the nearest _location_ that means something to people.  As such, we have a lot of tweets from "Miami Beach" in the Irma collection or "Pearland, TX" in the Harvey collection.
+Hurricanes Matthew and Harvey/Irma/Maria (HIM) see a different practice altogether: `geolocation`. I define this as the difference between having a "geotag" like a latitude and longitude and instead locating to the nearest _location_ that means something to people. This makes sense from an indexing/marketing perspective for textual searches as oppose to spatial queries.  As such, we have a lot of tweets from "Miami Beach" in the Irma collection or "Pearland, TX" in the Harvey collection.
 
 ### Why it's hard and not working well anymore
 - People geo-tag differently, the platforms have changed dramatically.
@@ -24,3 +24,10 @@ This user's geolocated activity appears to be exclusively cross-posted from the 
 #### [Scout_Explore](http://www.tweetsonamap.com/evacuation/?root=http://epic-analytics.cs.colorado.edu:9001/NEW/HARVEY2/&user=Scout_Explore)
 This user's home location is not actually a home, but rather the town called "Iowa Colony, Texas". This is IN the evacuation zone, however. They appear to shelter-in-place, but it is difficult to tell, they may just be tagging things in the area.
 
+## The Processing Pipeline
+The evacuation inspection tool, [tweetsonamap.com/evacuation/](http://tweetsonamap.com/evacuation/) is the 4th iteration of an exploratory tool that I've worked on for this work.
+
+Getting the tweets into this tool goes like this:
+
+1. Get Tweets
+2. Organize tweets into a `geojson`. This scales for both contextual streams as well as single-user information.
