@@ -31,3 +31,9 @@ Getting the tweets into this tool goes like this:
 
 1. Get Tweets
 2. Organize tweets into a `geojson`. This scales for both contextual streams as well as single-user information.
+3. Using Node to do the geospatial clustering calculations to clean the tweets.
+
+### Other Visualization Examples
+1. [Contextual Stream from Sandy](http://tweetsonamap.com/evacuation/?root=http://epic-analytics.cs.colorado.edu:9001/NEW/NYC_ZONEA/&user=LaLaHearts#14/40.5862/-73.9315)
+1. [Contextual Plus from Sandy](http://tweetsonamap.com/evacuation/index.html?user=linmuemuse&root=https://s3-us-west-1.amazonaws.com/movement-derivation/cdn/NEW/REDHOOK-PLUS/#14/40.6820/-73.9982)
+
